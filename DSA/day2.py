@@ -228,15 +228,27 @@
 # print(seen)
 #------------------------------------------------------
 #Problem 32: Bubble Sort Without Using sort()
-arr = [5, 3, 1, 4, 2]
-n = len(arr)
+# arr = [5, 3, 1, 4, 2]
+# n = len(arr)
 
-for i in range(len(arr)):
-    for j in range(0, n - i - 1):
-        if arr[j] > arr[j + 1]:
-            arr[j], arr[j + 1] = arr[j + 1], arr[j]
+# for i in range(len(arr)):
+#     for j in range(0, n - i - 1):
+#         if arr[j] > arr[j + 1]:
+#             arr[j], arr[j + 1] = arr[j + 1], arr[j]
 
-print("Sorted list:", arr)
+# print("Sorted list:", arr)
 #--------------------------------------------------
 #
 #Problem 33 — Merge Two Lists and Sort
+# l1=[1,2,22,33,20]
+# l2=[0,5,7,3,6]
+# l1.extend(l2)
+# for i in range(len(l1)):
+#   for j in range(0,len(l1)-1-i):
+#     if l1[j]>l1[j+1]:
+#       l1[j],l1[j+1]=l1[j+1],l1[j]
+# print(l1)
+#--------------------------------------------------------
+#problem 34 rotate a list by k positions (right)
+
+
