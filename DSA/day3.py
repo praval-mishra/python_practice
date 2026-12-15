@@ -85,3 +85,53 @@
 # print(lst)
 #--------------------------------------------------
 #Question 42: Transpose a Matrix.
+#---------------------------------------------------
+
+#Question 43 sum of digonal elements in a matrix
+# matrix = [
+#     [1, 2, 3],
+#     [4, 5, 6],
+#     [7, 8, 9]
+# ]
+# total=0
+# for i in range (3):
+#   total+=matrix[i][i]
+# print(total)
+#-----------------------------------------------------------
+# sum of secondary diagonal in a matrix 
+# matrix = [
+#     [2, 4, 6],
+#     [1, 5, 7],
+#     [3, 8, 9]
+# ]
+# diagonal_sum=0
+# for i in range(len(matrix)):
+#   diagonal_sum+=matrix[i][len(matrix)-1-i]
+# print(" the sum of the matrix is :",diagonal_sum)
+#-------------------------------------------------------------
+#Question 44: Right-angled star triangle
+# for i in range (5):
+#     for j in range(i+1):
+#         print("*",end=" ")
+#     print()
+#Question 45 — Star pyramid
+# for i in range (5):
+#     for j in range(4-i):
+#         print(" ",end="")
+#     print("*"*(2*i+1))
+#----------------------------------------------------------------
+#46 practice: Inverted right-angled triangle
+# for i in range(5):
+#     for j in range (5-i):
+#         print("*",end="")
+#     print()
+#------------------------------------------------------------
+# 47 problem : Hollow square
+# for i in range(5):
+#     for j in range(5):
+#         if (i==0 or i==4)or(j==0 or j==4):
+#             print("*",end="")
+#         else:
+#             print(" ",end="")
+#     print()
+#--------------------------------------------------

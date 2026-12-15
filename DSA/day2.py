@@ -136,7 +136,7 @@
 ##Problem 25: Count Words in a Sentence
 # s1=input("enter the frist string:")
 # count =0
-# for ch in s1.split():
+# for ch in s1.split(): 
 #   if ch.isalpha():
 #     count+=1
 # print(count)  
